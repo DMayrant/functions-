@@ -1,0 +1,5 @@
+users: 
+- name: John 
+  group: developers
+- name: Mikey
+  group: auditors  
